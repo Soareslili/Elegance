@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+
+    --font-display: 'Playfair Display', serif;
+
+
+    --color-primary: #FCFBF9;
+    --color-bg-primary:#F1EEEA;
+
+    --color-bg-card: #F9F8F5;
+
+    --color-text-primary: #141414;
+    --color-text-secundary: #666666;
+
+    --color-btn: #141414;
+}
+
